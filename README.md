@@ -31,11 +31,11 @@ If I built it again, I would check every extracted field against a schema, show 
 ## Run it
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run dev
 ```
 
-Signing in needs Kinde keys, and image upload needs `NEXT_PUBLIC_FASTAPI_API_URL`.
+The flag is needed because some packages have moved on since 2025. Signing in needs Kinde keys, and image upload needs `NEXT_PUBLIC_FASTAPI_API_URL`.
 
 ## Credits
 
